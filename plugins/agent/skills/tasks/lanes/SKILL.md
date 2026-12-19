@@ -1,11 +1,13 @@
 ---
 name: lanes
-description: Use when starting work or a new stage of it, such as a design, review or investigation, delegating it to a subagent, another session or a workflow, splitting it across agents or pull requests, or assessing it, to choose its lane, model and effort.
+description: Use when starting any work, or a design, review, investigation or other new stage of it, delegating it to a subagent, another session or a workflow, splitting it across agents or pull requests, or assessing it, to choose its lane, model and effort.
+metadata:
+  always-on: true
 ---
 
 # Capability lanes
 
-Rate the judgment the work needs now and pick the least capable lane that does it reliably, given its uncertainty, the cost of a wrong call and how the result is verified. Give the concrete reason. Rate your own work before starting it or a new stage of it, such as a design, review or investigation, and each delegation when you make it. Accepted decisions stay settled, and importance alone never raises a lane.
+Rate the judgment the work needs now and pick the least capable lane that does it reliably, given its uncertainty, the cost of a wrong call and how the result is verified. Give the concrete reason. Rate your own work before starting it or a design, review, investigation or other new stage of it, and each delegation when you make it. Accepted decisions stay settled, and importance alone never raises a lane.
 
 - **L1:** consequential design, or an independent evaluation of one.
 - **L2:** high-stakes diagnosis or review within an established approach.
@@ -18,7 +20,7 @@ Checking conformance to a settled design is L4. A handoff, commit or publish lea
 
 A structural change to code the project names as critical, adding, removing, renaming, moving or reshaping a module, type, error or public interface, is at least L3 unless the design or task already decides each part of the change, its shape and where it lives.
 
-Take the model and effort from the lane table in the project's instructions or the tool running you, otherwise ask the user, and pass both on every delegation, including one from a subagent. A subagent keeps its lane; work at another lane goes to a new subagent.
+Take the model and effort from the lane table in the project's instructions or the tool running you, otherwise ask the user, and pass both on every delegation, including one from a subagent. A subagent keeps its lane, so delegate work at another lane to a new subagent, not one already running.
 
 Delegate related work that needs a stronger lane than yours, or a fresh context, to a subagent at its lane that you can follow, without waiting to be asked, and keep ownership of its result. Do other work your lane covers yourself. Tell a delegated agent to stop everything it started in the background before it reports done. Hand a different goal to a separate session.
 
