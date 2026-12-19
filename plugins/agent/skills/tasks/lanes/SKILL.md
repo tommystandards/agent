@@ -1,11 +1,11 @@
 ---
 name: lanes
-description: Use when delegating work to a subagent, another session or a workflow, or splitting one goal across agents or pull requests, before doing it, or when asked to assess work, to choose its lane, model and effort.
+description: Use when starting work or a new stage of it, such as a design, review or investigation, delegating it to a subagent, another session or a workflow, splitting it across agents or pull requests, or assessing it, to choose its lane, model and effort.
 ---
 
 # Capability lanes
 
-Rate the judgment the work needs now and pick the least capable lane that does it reliably, given its uncertainty, the cost of a wrong call and how the result is verified. Give the concrete reason. Rate each delegation when you make it. Accepted decisions stay settled, and importance alone never raises a lane.
+Rate the judgment the work needs now and pick the least capable lane that does it reliably, given its uncertainty, the cost of a wrong call and how the result is verified. Give the concrete reason. Rate your own work before starting it or a new stage of it, such as a design, review or investigation, and each delegation when you make it. Accepted decisions stay settled, and importance alone never raises a lane.
 
 - **L1:** consequential design, or an independent evaluation of one.
 - **L2:** high-stakes diagnosis or review within an established approach.
@@ -20,7 +20,7 @@ A structural change to code the project names as critical, adding, removing, ren
 
 Take the model and effort from the lane table in the project's instructions or the tool running you, otherwise ask the user, and pass both on every delegation, including one from a subagent. A subagent keeps its lane; work at another lane goes to a new subagent.
 
-Delegate related work that needs a fresh context to a subagent you can follow, and keep ownership of its result. Tell a delegated agent to stop everything it started in the background before it reports done. Hand a different goal to a separate session.
+Delegate related work that needs a stronger lane than yours, or a fresh context, to a subagent at its lane that you can follow, without waiting to be asked, and keep ownership of its result. Do other work your lane covers yourself. Tell a delegated agent to stop everything it started in the background before it reports done. Hand a different goal to a separate session.
 
 Do one goal as one piece, built by one agent in one pull request. Split it across agents or pull requests only when all three hold, and state each answer before splitting: (a) the parts change no file in common, and every interface between them is already merged or written in an accepted design, by name and signature; (b) the machine has a free core and memory for each part's build and tests, and the remaining usage covers each part's full run; (c) the time saved is more than each extra part adds: its own context, build, review loop and relayed interface changes. A dependency table shows order, not independence. Stacking removes waiting, not review. A part with its own work item is still part of the goal. Changes in separate repositories, and steps that must be merged or released before the next can start, are separate pull requests, and handing later steps to another lane is a handoff, not a split.
 
