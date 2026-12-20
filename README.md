@@ -4,8 +4,12 @@ Apply these conventions to how a coding agent works in a project, whatever its
 language. A project can select them independently of its coding agent.
 
 The `agent` plugin lives in `plugins/agent/`. Each convention lives in full in
-the skill that applies it, under `skills/conventions/`. A procedure that needs
-judgement is a task, under `skills/tasks/`.
+the skill that applies it, under `skills/conventions/`, and a procedure that
+needs judgement is a task, under `skills/tasks/`. A skill marked
+`metadata: {always-on: true}`, such as `agent:lanes`, is in the agent's
+instructions wherever the tooling that starts the agent reads that key. Claude
+Code and Codex don't read it, so without such tooling it loads by its
+description, as the others do.
 
 | Skill | What it covers |
 | --- | --- |
