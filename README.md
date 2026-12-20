@@ -4,8 +4,12 @@ Apply these conventions to how a coding agent works in a project, whatever its
 language. A project can select them independently of its coding agent.
 
 The `agent` plugin lives in `plugins/agent/`. Each convention lives in full in
-the skill that applies it, under `skills/conventions/`. A procedure that needs
-judgement is a task, under `skills/tasks/`.
+the skill that applies it, under `skills/conventions/`, and a procedure that
+needs judgement is a task, under `skills/tasks/`. A skill marked
+`metadata: {always-on: true}`, such as `agent:lanes`, is in the agent's
+instructions wherever the tooling that starts the agent reads that key. Claude
+Code and Codex don't read it, so without such tooling it loads by its
+description, as the others do.
 
 | Skill | What it covers |
 | --- | --- |
@@ -14,5 +18,5 @@ judgement is a task, under `skills/tasks/`.
 | [`agent:project-setup`](plugins/agent/skills/conventions/project-setup/SKILL.md) | Selecting a repository's standards and plugins, and where the selection lives |
 | [`agent:instruction-files`](plugins/agent/skills/conventions/instruction-files/SKILL.md) | Pairing `AGENTS.md` and `CLAUDE.md` |
 | [`agent:naming`](plugins/agent/skills/conventions/naming/SKILL.md) | Plain names for files, commands, flags, types and variables |
-| [`agent:lanes`](plugins/agent/skills/tasks/lanes/SKILL.md) | Task: choosing the capability lane before each delegation of agent work, and when one goal may be split across agents or pull requests |
+| [`agent:lanes`](plugins/agent/skills/tasks/lanes/SKILL.md) | Task: rating the capability lane of agent work before doing or delegating it, and when one goal may be split across agents or pull requests |
 | [`agent:mistakes`](plugins/agent/skills/tasks/mistakes/SKILL.md) | Task: finding a pointed-out mistake's causes and routing each fix |
