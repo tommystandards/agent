@@ -1,4 +1,4 @@
-# agent-standards: standards/guide/concepts.toml
+# agent: standards/guide/concepts.toml
 # Concepts in teaching order. Every concept's prerequisites come earlier in the file.
 subject = "agents"
 teaching = "standards/guide/teaching.md"   # how agents are taught: the learner's own sessions and incidents first

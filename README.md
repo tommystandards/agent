@@ -23,5 +23,5 @@ The `agents` learning subject teaches how models and harnesses such as Claude
 Code and Codex behave, so you can steer them, spot features they already
 provide and explain their mistakes. Its [concept map](standards/guide/concepts.toml)
 and [teaching guide](standards/guide/teaching.md) are read by the `learning`
-plugin from [learning standards](https://github.com/tjentic/learning-standards);
-start it with `learning start agents tjentic/agent-standards`.
+plugin from [learning standards](https://github.com/tommystandards/learning);
+start it with `learning start agents tommystandards/agent`.
