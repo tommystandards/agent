@@ -19,7 +19,7 @@ An adequate rule needs no change; say so.
 
 Route each fix by cause:
 
-- **Skill defect:** fix it in its publisher now, through a subagent chosen with `agent:lanes` or a handoff if it is separate work, or defer it as a work item in the publisher's tracker.
+- **Skill defect:** fix it in its publisher now, as `agent:lanes` says if it is separate work, or defer it as a work item in the publisher's tracker.
 - **Tool gap:** report it where the tool's owner tracks gaps, through its own reporting tool if it has one, otherwise as a work item in its tracker.
 - **Prompt wording:** tell the user in one sentence what the wording invited and a better phrasing, and record it, paraphrased, where the user keeps prompting notes. Where there are none, give the note to the user in your reply and say it wasn't recorded.
 - **Agent error:** say so plainly.
