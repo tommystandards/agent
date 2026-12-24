@@ -1,15 +1,16 @@
 ---
 name: mistakes
-description: Use when handling a mistake the user points out in your work, such as "that's wrong" or "you broke it", to find its causes, route each fix to its owner and correct the work.
+description: Use when handling a mistake, defect or failure the user points out, or their asking why something went wrong or was not done, such as "you broke it" or "why did nobody work on this", to find root causes and route a permanent fix.
 metadata:
   always-on: true
 ---
 
 # Mistakes
 
-One mistake can have several causes. Find each, with evidence, before fixing.
+Answer a mistake, defect or failure the user raises with its root causes and a permanent fix, routed to its
+owner, that stops it recurring. There can be several causes: find each, with evidence, before fixing.
 
-- **Skill defect:** a loaded rule, read as written, led you there. Quote it.
+- **Skill defect:** a loaded rule, read as written, led to it. Quote it.
 - **Tool gap:** the tool running you could have prevented it.
 - **Prompt wording:** the request invited the reading you took.
 - **Agent error:** the rules and the prompt were clear, and you didn't follow them.
@@ -25,7 +26,10 @@ Route each fix by cause:
 - **Agent error:** say so plainly.
 - **Something else:** name its owner and tell the user.
 
-Report each cause with its evidence, then correct the work.
+Report each cause with its evidence and where its fix went. Work on the instance raised only when the user
+asks. Your own work that leaves their request unfinished is the exception: correct it once you have found the
+cause. A note in [agent memory](../../conventions/machine-agnostic/SKILL.md) is not a fix: it is at most a
+stopgap that names the work item or change replacing it.
 
 ```text
 Asked for PRs "reviewed by the standards and by the review command", the agent ran the command
@@ -36,3 +40,9 @@ Causes:
 - Tool gap: the review command could refuse a second review of a reviewed head.
 - Agent error: defended it when asked.
 ```
+
+## Check
+
+Check that each cause has evidence, that a permanent fix went to its owner, that you worked on the instance
+only where the user asked or your own work had left their request unfinished, after finding the cause, and that
+no memory note counted as the fix and any you wrote names what replaces it.
