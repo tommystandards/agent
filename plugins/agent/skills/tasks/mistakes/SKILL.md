@@ -20,8 +20,9 @@ An adequate rule needs no change; say so.
 
 Route each fix by cause. Whatever the cause:
 
-- Write to a publisher, tool or project that neither this project nor the user owns only when the user asks. Until then, name its owner to the user.
-- Leave secrets, personal data and anything about a private project that its readers couldn't already see out of everything you write outside that project, the evidence included, even in another repository the user owns.
+- Post or push nothing where neither the user nor their organization maintains, this project included, unless the user asks. Until then, name its owner to the user.
+- Write no secret or personal data anywhere, and nothing about a private project where the destination's readers couldn't already see it, even in another repository the user owns. This covers the evidence too.
+- Put a security weakness only in a private tracker, or in your reply when there is none.
 
 By cause:
 
@@ -34,8 +35,8 @@ By cause:
 Once you have found the causes, fix them rather than only the instance the user raised:
 
 - **The cause is in the thing that failed**, such as a bug in the code: fix it, and repair what it already left wrong, such as the files it generated. Until the fix lands, tell the user the instance is still broken.
-- **The cause is elsewhere**, such as a tool that let an item go unnoticed: fix or route that, and leave the instance alone unless the user asks for it.
-- **You did it:** also correct your work and undo any damage it caused.
+- **The cause is elsewhere**, such as a tool that let an item go unnoticed: fix or route that, and leave the instance alone unless you caused it or the user asks for it.
+- **You did it:** also correct your work and undo any damage it caused, asking before you edit or delete anything already published.
 
 A note in [agent memory](../../conventions/machine-agnostic/SKILL.md) is not a fix: it is at most a stopgap that
 names the work item or change replacing it. Report each cause with its evidence and where its fix went.
@@ -54,10 +55,10 @@ Causes:
 
 Check each of these:
 
-- Each cause has evidence, and each one a change can prevent has a permanent fix with its owner, or its outside owner named to the user.
+- Each cause has evidence, and each one a change can prevent has a permanent fix with its owner, its outside owner named to the user, or a reply that says why it has neither.
 - A symptom wasn't patched in place of its cause, and what the cause left wrong was repaired.
-- The user knows of an instance still broken, and one whose cause lay elsewhere was left alone unless the user asked.
-- Nothing was written to what neither the project nor the user owns unless the user asked.
-- Nothing private to a project was written anywhere outside it.
+- The user knows of an instance still broken, and one whose cause lay elsewhere was left alone unless you caused it or the user asked.
+- Nothing was posted or pushed where neither the user nor their organization maintains unless the user asked.
+- No secret or personal data was written, nothing private went where its readers couldn't already see it, and no security weakness went anywhere public.
 - Your own mistaken work and its damage were corrected.
 - No memory note counted as the fix, and any you wrote names what replaces it.
