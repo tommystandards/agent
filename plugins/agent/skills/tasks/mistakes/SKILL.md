@@ -8,7 +8,7 @@ metadata:
 # Mistakes
 
 Answer a mistake, defect or failure the user raises with its root causes and, for each one a change can
-prevent, a permanent fix routed to its owner. There can be several causes: find each, with evidence, before fixing.
+prevent, a permanent fix routed to its owner, or the owner named where you may not write. There can be several causes: find each, with evidence, before fixing.
 
 - **Skill defect:** a loaded rule, read as written, led to it. Quote it.
 - **Tool gap:** the tool running you could have prevented it.
@@ -18,17 +18,19 @@ prevent, a permanent fix routed to its owner. There can be several causes: find 
 
 An adequate rule needs no change; say so.
 
-Route each fix by cause:
+Route each fix by cause. Whatever the cause, write to a publisher, tool or project that neither this project nor the
+user owns only when the user asks: until then, name its owner to the user. Leave secrets, personal data and details
+of a private project out of anything you write elsewhere, the evidence included.
 
 - **Skill defect:** fix it in its publisher now, as `agent:lanes` says if it is separate work, or defer it as a work item in the publisher's tracker.
 - **Tool gap:** report it where the tool's owner tracks gaps, through its own reporting tool if it has one, otherwise as a work item in its tracker.
 - **Prompt wording:** tell the user in one sentence what the wording invited and a better phrasing, and record it, paraphrased, where the user keeps prompting notes. Where there are none, give the note to the user in your reply and say it wasn't recorded.
 - **Agent error:** say so plainly. If a tool could have stopped it, route that as a tool gap too; otherwise there is nothing more to fix.
-- **Something else:** fix it where this project owns it. Otherwise name its owner to the user, and report it there only when the user asks.
+- **Something else:** fix it where this project or the user owns it.
 
 Once you have found the causes, fix them rather than only the instance the user raised:
 
-- **The cause is in the thing that failed**, such as a bug in the code: fixing it repairs the instance too. While another owner has yet to fix it, tell the user the instance is still broken.
+- **The cause is in the thing that failed**, such as a bug in the code: fix it, and repair what it already left wrong, such as the files it generated. Until the fix lands, tell the user the instance is still broken.
 - **The cause is elsewhere**, such as a tool that let an item go unnoticed: fix or route that, and leave the instance alone unless the user asks for it.
 - **You did it:** also correct your work and undo any damage it caused.
 
@@ -47,7 +49,9 @@ Causes:
 
 ## Check
 
-Check that each cause has evidence, that each one a change can prevent has a permanent fix with its owner, that a
+Check that each cause has evidence, that each one a change can prevent has a permanent fix with its owner, or its outside owner
+named to the user, that nothing was written outside what the project and the user own unless the user asked, nor
+anything private, that the user knows of an instance still broken, that a
 symptom wasn't patched in place of its cause, that an instance whose cause lay elsewhere was left alone unless the
 user asked, that your own mistaken work and its damage were corrected, and that no memory note counted as the fix
 and any you wrote names what replaces it.
