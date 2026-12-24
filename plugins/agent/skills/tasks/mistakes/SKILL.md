@@ -24,11 +24,11 @@ Route each fix by cause:
 - **Tool gap:** report it where the tool's owner tracks gaps, through its own reporting tool if it has one, otherwise as a work item in its tracker.
 - **Prompt wording:** tell the user in one sentence what the wording invited and a better phrasing, and record it, paraphrased, where the user keeps prompting notes. Where there are none, give the note to the user in your reply and say it wasn't recorded.
 - **Agent error:** say so plainly. If a tool could have stopped it, route that as a tool gap too; otherwise there is nothing more to fix.
-- **Something else:** name its owner and tell the user.
+- **Something else:** name its owner, fix it where this project owns it or report it where the owner tracks work, and tell the user.
 
 Once you have found the causes, fix them rather than only the instance the user raised:
 
-- **The cause is in the thing that failed**, such as a bug in the code: fix it there, which repairs the instance too. Don't patch the symptom.
+- **The cause is in the thing that failed**, such as a bug in the code: its fix, made or reported as its owner above allows, repairs the instance too.
 - **The cause is elsewhere**, such as a tool that let an item go unnoticed: fix or route that, and leave the instance alone unless the user asks for it.
 - **You did it:** also correct your work and undo any damage it caused.
 
