@@ -19,5 +19,5 @@ description, as the others do.
 | [`agent:instruction-files`](plugins/agent/skills/conventions/instruction-files/SKILL.md) | Pairing `AGENTS.md` and `CLAUDE.md` |
 | [`agent:naming`](plugins/agent/skills/conventions/naming/SKILL.md) | Plain names for files, commands, flags, types and variables |
 | [`agent:skills`](plugins/agent/skills/conventions/skills/SKILL.md) | Opening the listed skills that match each kind of work before its first edit |
-| [`agent:lanes`](plugins/agent/skills/tasks/lanes/SKILL.md) | Task: rating the capability lane of agent work before doing or delegating it, giving separate work to a subagent, and when one goal may be split across agents or pull requests |
+| [`agent:lanes`](plugins/agent/skills/tasks/lanes/SKILL.md) | Task: rating the capability lane of agent work before doing or delegating it, giving separate and cheaper work to a subagent, and when one goal may be split across agents or pull requests |
 | [`agent:mistakes`](plugins/agent/skills/tasks/mistakes/SKILL.md) | Task: finding the root causes of a mistake or failure the user raises and routing a permanent fix |
