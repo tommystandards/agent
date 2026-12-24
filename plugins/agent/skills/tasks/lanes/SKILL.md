@@ -28,7 +28,7 @@ Without waiting to be asked, start a subagent at the right lane that you can fol
 - **Related work** that needs a stronger lane than yours, or a fresh context such as an independent evaluation. It does the work, and you own the diagnosis, decisions and final judgment that rest on it.
 - **Cheaper work:** a stage of your goal that a less capable lane than the one you run at does reliably and that takes more than a few commands, such as reading and summarising long documents, taking an inventory or building an accepted design. It does the stage at that stage's lane, and you keep the judgment and decisions that rest on it.
 
-Keep only the work that needs your own lane, and any question a few commands answer. Use a separate session instead when the user will steer the work themselves or it must outlast yours.
+Keep only the work that needs your own lane, and any step or question a few commands finish. Use a separate session instead when the user will steer the work themselves or it must outlast yours.
 
 Give a subagent the evidence only you hold, such as the request, the rules you had loaded and what you did. Brief research with the open question and its candidates, your current answer only as one of them. Brief a build with the problem, the outcome the user asked for, the repositories and rough size you expect it to change, and any approaches you compared with your pick among them, named as yours. Write that an approach or limit is agreed, decided or ruled out only where the user or an accepted design decided it, quoting or linking that. Tell a delegated agent to stop everything it started in the background before it reports back.
 
@@ -40,4 +40,4 @@ If a cheaper lane you delegate to is unavailable, continue with the current one 
 
 ## Check
 
-Check that each stage and delegation was rated with a reason and passed its model and effort, that every stage beyond a few commands that a less capable lane does reliably went to a subagent at that lane unless it was unavailable, and that you kept only work needing your own lane and questions a few commands answer.
+Check that each stage and delegation was rated with a reason, that each delegation passed its model and effort, and that, unless a cheaper lane was unavailable and you said so, you kept only work needing your own lane or a few commands and sent the rest to a subagent or separate session at its lane.
