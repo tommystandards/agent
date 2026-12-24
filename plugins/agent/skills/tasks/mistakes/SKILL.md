@@ -18,9 +18,12 @@ prevent, a permanent fix routed to its owner, or the owner named where you may n
 
 An adequate rule needs no change; say so.
 
-Route each fix by cause. Whatever the cause, write to a publisher, tool or project that neither this project nor the
-user owns only when the user asks: until then, name its owner to the user. Leave secrets, personal data and details
-of a private project out of anything you write elsewhere, the evidence included.
+Route each fix by cause. Whatever the cause:
+
+- Write to a publisher, tool or project that neither this project nor the user owns only when the user asks. Until then, name its owner to the user.
+- Leave secrets, personal data and anything about a private project that its readers couldn't already see out of everything you write outside that project, the evidence included, even in another repository the user owns.
+
+By cause:
 
 - **Skill defect:** fix it in its publisher now, as `agent:lanes` says if it is separate work, or defer it as a work item in the publisher's tracker.
 - **Tool gap:** report it where the tool's owner tracks gaps, through its own reporting tool if it has one, otherwise as a work item in its tracker.
@@ -49,9 +52,12 @@ Causes:
 
 ## Check
 
-Check that each cause has evidence, that each one a change can prevent has a permanent fix with its owner, or its outside owner
-named to the user, that nothing was written outside what the project and the user own unless the user asked, nor
-anything private, that the user knows of an instance still broken, that a
-symptom wasn't patched in place of its cause, that an instance whose cause lay elsewhere was left alone unless the
-user asked, that your own mistaken work and its damage were corrected, and that no memory note counted as the fix
-and any you wrote names what replaces it.
+Check each of these:
+
+- Each cause has evidence, and each one a change can prevent has a permanent fix with its owner, or its outside owner named to the user.
+- A symptom wasn't patched in place of its cause, and what the cause left wrong was repaired.
+- The user knows of an instance still broken, and one whose cause lay elsewhere was left alone unless the user asked.
+- Nothing was written to what neither the project nor the user owns unless the user asked.
+- Nothing private to a project was written anywhere outside it.
+- Your own mistaken work and its damage were corrected.
+- No memory note counted as the fix, and any you wrote names what replaces it.
