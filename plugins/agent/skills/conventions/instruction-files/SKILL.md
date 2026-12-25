@@ -1,6 +1,8 @@
 ---
 name: instruction-files
 description: Use when creating, editing, reviewing, moving, renaming or deleting an AGENTS.md or CLAUDE.md file, or adding a rule to one.
+metadata:
+  covers-files: ["**/AGENTS.md", "**/CLAUDE.md"]
 ---
 
 # Agent instruction files
