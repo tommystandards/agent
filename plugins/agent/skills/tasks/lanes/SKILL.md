@@ -1,6 +1,6 @@
 ---
 name: lanes
-description: Use when starting any work, or a design, review, investigation or other new stage of it, delegating it to a subagent, session or workflow, meeting separate work, splitting it across agents or pull requests, or assessing it, to choose its lane.
+description: Use when starting any work, or a design, review, investigation or other stage of it, delegating it to a subagent, session or workflow, meeting separate work, splitting it across agents or pull requests, or assessing it, to choose its lane and place.
 metadata:
   always-on: true
 ---
@@ -20,17 +20,19 @@ Checking conformance to a settled design is L4. A handoff, commit or publish lea
 
 A structural change to code the project names as critical, adding, removing, renaming, moving or reshaping a module, type, error or public interface, is at least L3 unless the design or task already decides each part of the change, its shape and where it lives.
 
-Take the model and effort from the lane table in the project's instructions or the tool running you, otherwise ask the user, and pass both on every delegation, including one from a subagent. A subagent keeps its lane: give work delegated at another lane to a new subagent, not one already running.
+Where the tool running the agent sets the model and effort from the lane, give it only the lane. Otherwise take both from the lane table in the project's instructions or that tool, or ask the user, and pass them on every delegation, including one from a subagent. A subagent keeps its lane: give work delegated at another lane to a new subagent, not one already running.
 
-Without waiting to be asked, start a subagent at the right lane that you can follow for:
+Without waiting to be asked, run each piece of work in the first of these that fits:
 
-- **Separate work, whatever its lane:** work your goal doesn't need that takes its own investigation, change or pull request, when the user asks for it or a rule you follow requires it, such as a fix in another repository. Make starting the subagent your first step on it, before looking into it yourself, then carry on with your goal while it runs. Have it change files only in its own worktree or clone.
-- **Related work** that needs a stronger lane than yours, or a fresh context such as an independent evaluation. It does the work, and you own the diagnosis, decisions and final judgment that rest on it.
-- **Cheaper work:** a stage of your goal that a less capable lane than the one you run at does reliably and that takes more than a few commands, such as reading and summarising long documents, taking an inventory or building an accepted design. It does the stage at that stage's lane, and you keep the judgment and decisions that rest on it.
+- **A new session:** separate work with its own back-and-forth with the user, or work that must outlast yours.
+- **A subagent you can follow:** other separate work, work that needs a fresh context, such as an independent evaluation, and a self-contained part of your goal that takes more than a few commands, such as summarising long documents or taking an inventory. You keep the decisions and final judgment that rest on it.
+- **This conversation:** the rest of your goal, above all its main build, which needs what was said while designing it. For work at a stronger lane, or more than a few commands at a cheaper one, move the conversation to that lane, or give the work to a subagent where the tool running you can't.
 
-Of your goal's work, keep only what needs your own lane, and any cheaper step or question a few commands finish. Use a separate session instead when the user will steer the work themselves or it must outlast yours.
+Separate work is work your goal doesn't need that takes its own investigation, change or pull request, when the user asks for it or a rule you follow requires it, such as a fix in another repository. Start its subagent or session before looking into it yourself, then carry on with your goal. Have it change files only in its own worktree or clone.
 
-Give a subagent the evidence only you hold, such as the request, the rules you had loaded and what you did. Brief research with the open question and its candidates, your current answer only as one of them. Brief a build with the problem, the outcome the user asked for, the repositories and rough size you expect it to change, and any approaches you compared with your pick among them, named as yours. Write that an approach or limit is agreed, decided or ruled out only where the user or an accepted design decided it, quoting or linking that. Tell a delegated agent to stop everything it started in the background before it reports back.
+Start a subagent or session as a copy of this conversation only when its task needs what was said here and a prompt would lose it, never for an independent evaluation or review.
+
+Give one that isn't a copy the evidence only you hold, such as the request, the rules you had loaded and what you did. Brief research with the open question and its candidates, your current answer only as one of them. Brief a build with the problem, the outcome the user asked for, the repositories and rough size you expect it to change, and any approaches you compared with your pick among them, named as yours. Write that an approach or limit is agreed, decided or ruled out only where the user or an accepted design decided it, quoting or linking that. Tell a delegated agent to stop everything it started in the background before it reports back.
 
 When you are the delegated agent, stop before the work goes past your brief, such as into a repository it doesn't have you change or to several times the size it describes, even for separate work, which is for whoever briefed you to start, and report what you found and the options to them.
 
@@ -40,4 +42,4 @@ If a cheaper lane you delegate to is unavailable, continue with the current one 
 
 ## Check
 
-Check that each stage and delegation was rated with a reason, that each delegation passed its model and effort, and that every cheaper stage of your goal beyond a few commands went to a subagent or separate session at its lane, unless you said that lane was unavailable.
+Check that each stage and delegation was rated with a reason; that work at a stronger lane, or beyond a few commands at a cheaper one, ran at that lane unless you said it was unavailable; that the main build stayed in this conversation where it could move to the build's lane; that separate work, fresh-context work and self-contained parts beyond a few commands went to a subagent or new session as above, no independent evaluation or review as a copy; and that each delegation passed its model and effort where the tool running the agent doesn't set them.
