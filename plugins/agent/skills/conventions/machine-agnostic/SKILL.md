@@ -1,6 +1,9 @@
 ---
 name: machine-agnostic
 description: Use when fixing, adding or changing setup, configuration, a script, secret, tool or anything else a run depends on, or saving a rule, lesson or memory note, so it works from a fresh clone on any machine and client.
+metadata:
+  covers-files: ["**/install.sh", "**/install.ps1", "**/scripts/**", "**/Makefile", "**/Dockerfile", ".devcontainer/**"]
+  covers-commands: ["brew install", "cargo install", "npm install -g", "npm install --global", "uv tool install", "pipx install", "claude mcp add", "codex mcp add"]
 ---
 
 # Machine-agnostic
