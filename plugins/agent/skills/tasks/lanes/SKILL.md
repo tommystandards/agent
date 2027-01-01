@@ -25,7 +25,7 @@ Where the tool running the agent sets the model and effort from the lane, give i
 Without waiting to be asked, run each piece of work in the first of these that fits:
 
 - **A new session:** separate work with its own back-and-forth with the user, or work that must outlast yours.
-- **A subagent you can follow:** other separate work, work that needs a fresh context, such as an independent evaluation, and a self-contained part of your goal that takes more than a few commands, such as summarising long documents or taking an inventory. You keep the decisions and final judgment that rest on it.
+- **A subagent you can follow:** other separate work, work that needs a fresh context, such as an independent evaluation, and a self-contained part of your goal, other than its build, that takes more than a few commands, such as summarising long documents or taking an inventory. You keep the decisions and final judgment that rest on it.
 - **This conversation:** the rest of your goal, above all its main build, which needs what was said while designing it. For work at a stronger lane, or more than a few commands at a cheaper one, move the conversation to that lane, or give the work to a subagent where the tool running you can't.
 
 Separate work is work your goal doesn't need that takes its own investigation, change or pull request, when the user asks for it or a rule you follow requires it, such as a fix in another repository. Start its subagent or session before looking into it yourself, then carry on with your goal. Have it change files only in its own worktree or clone.
@@ -42,4 +42,4 @@ If a cheaper lane you delegate to is unavailable, continue with the current one 
 
 ## Check
 
-Check that each stage and delegation was rated with a reason; that work at a stronger lane, or beyond a few commands at a cheaper one, ran at that lane unless you said it was unavailable; that the main build stayed in this conversation where it could move to the build's lane; that separate work, fresh-context work and self-contained parts beyond a few commands went to a subagent or new session as above, no independent evaluation or review as a copy; and that each delegation passed its model and effort where the tool running the agent doesn't set them.
+Check that each stage and delegation was rated with a reason; that work at a stronger lane ran there, or the user was asked how to proceed; that work beyond a few commands at a cheaper lane ran there, unless you said it was unavailable; that the main build stayed in this conversation where it could move to the build's lane; that separate work, fresh-context work and self-contained parts other than the build, beyond a few commands, went to a subagent or new session as above, no independent evaluation or review as a copy; and that each delegation passed its model and effort where the tool running the agent doesn't set them.
