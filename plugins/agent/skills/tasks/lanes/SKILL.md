@@ -2,7 +2,10 @@
 name: lanes
 description: Use when starting any work, or a design, review, investigation or other stage of it, delegating it to a subagent, session or workflow, meeting separate work, splitting it across agents or pull requests, or assessing it, to choose its lane and place.
 metadata:
-  always-on: true
+  covers-commands: ["tj lane", "tj handoff", "tj fork"]
+  covers-moments: [plan, review]
+  loads-on: {run: "tj handoff \"Fix exports\" --title exports"}
+  not-on: {run: tj item list}
 ---
 
 # Capability lanes

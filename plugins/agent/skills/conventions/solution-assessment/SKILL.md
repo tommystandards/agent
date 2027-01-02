@@ -3,6 +3,9 @@ name: solution-assessment
 description: Use when recommending or choosing between options, such as names, designs, libraries, keeping what exists or other alternatives, or planning, starting or reviewing general-purpose code, such as a helper, parser, typed ID, algorithm or reusable tool.
 metadata:
   covers-commands: ["cargo add", "uv add", "poetry add", "pnpm add", "yarn add", "dotnet add"]
+  covers-moments: [plan]
+  loads-on: {create: src/retry.rs}
+  not-on: {run: git status}
 ---
 
 # Solution assessment
