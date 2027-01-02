@@ -1,6 +1,6 @@
 ---
 name: solution-assessment
-description: Use when recommending or choosing between options, such as names, designs, libraries or keeping what exists, or planning, starting or reviewing general-purpose code, such as a helper, parser, typed ID, algorithm or reusable tool.
+description: Use when recommending or choosing between options, such as names, designs, libraries, keeping what exists or other alternatives, or planning, starting or reviewing general-purpose code, such as a helper, parser, typed ID, algorithm or reusable tool.
 metadata:
   covers-commands: ["cargo add", "uv add", "poetry add", "pnpm add", "yarn add", "dotnet add"]
 ---
@@ -19,7 +19,7 @@ Owns how options are compared and recommended, and choosing between existing cod
 - Solve deterministic work with deterministic code: a script, fixture or dummy process.
 
 ```text
-Four of five services call their date-formatting folder `misc`.
+Four of five services call their date-formatting folder `misc`, and one `dates`.
 Recommend: `dates` in all five, because it says what the folder holds. Cost: renaming four folders and their imports.
 
 Need: a typed UUID for each entity.
