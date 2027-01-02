@@ -4,6 +4,8 @@ description: Use when fixing, adding or changing setup, configuration, a script,
 metadata:
   covers-files: ["**/install.sh", "**/install.ps1", "**/scripts/**", "**/Makefile", "**/Dockerfile", ".devcontainer/**"]
   covers-commands: ["claude mcp add", "codex mcp add"]
+  loads-on: {write: scripts/setup.sh}
+  not-on: {write: src/export.rs}
 ---
 
 # Machine-agnostic

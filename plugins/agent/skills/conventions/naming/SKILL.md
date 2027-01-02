@@ -2,7 +2,10 @@
 name: naming
 description: Use when choosing or reviewing a name for a file, folder, command, flag, setting, type, function, variable or module.
 metadata:
+  covers-new-files: ["**/*"]
   covers-commands: ["git mv"]
+  loads-on: {create: src/export.rs}
+  not-on: {write: src/export.rs}
 ---
 
 # Naming

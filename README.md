@@ -5,11 +5,11 @@ language. A project can select them independently of its coding agent.
 
 The `agent` plugin lives in `plugins/agent/`. Each convention lives in full in
 the skill that applies it, under `skills/conventions/`, and a procedure that
-needs judgement is a task, under `skills/tasks/`. A skill marked
-`metadata: {always-on: true}`, such as `agent:lanes`, is in the agent's
-instructions wherever the tooling that starts the agent reads that key. Claude
-Code and Codex don't read it, so without such tooling it loads by its
-description, as the others do.
+needs judgement is a task, under `skills/tasks/`. Each skill's `metadata` says
+when it loads, in
+[TJentic's format](https://github.com/tjentic/tjentic/blob/main/docs/skill-format/README.md):
+TJentic gives an agent its text before the step it is about. Without TJentic,
+Claude Code and Codex load it by its description.
 
 | Skill | What it covers |
 | --- | --- |
@@ -18,6 +18,5 @@ description, as the others do.
 | [`agent:project-setup`](plugins/agent/skills/conventions/project-setup/SKILL.md) | Selecting a repository's standards and plugins, and where the selection lives |
 | [`agent:instruction-files`](plugins/agent/skills/conventions/instruction-files/SKILL.md) | Pairing `AGENTS.md` and `CLAUDE.md` |
 | [`agent:naming`](plugins/agent/skills/conventions/naming/SKILL.md) | Plain names for files, commands, flags, types and variables |
-| [`agent:skills`](plugins/agent/skills/conventions/skills/SKILL.md) | Opening the listed skills that match each kind of work before its first edit |
 | [`agent:lanes`](plugins/agent/skills/tasks/lanes/SKILL.md) | Task: rating the capability lane of agent work before doing or delegating it, choosing whether it runs in this conversation, a subagent or a new session, and when one goal may be split across agents or pull requests |
 | [`agent:mistakes`](plugins/agent/skills/tasks/mistakes/SKILL.md) | Task: finding the root causes of a mistake or failure the user raises and routing a permanent fix |

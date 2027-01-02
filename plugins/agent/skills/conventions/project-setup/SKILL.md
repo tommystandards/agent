@@ -4,6 +4,8 @@ description: Use when starting code in a new repository, language or stack, befo
 metadata:
   covers-files: [".claude/settings.json", ".claude/settings.local.json", ".codex/config.toml"]
   covers-commands: ["gh repo create", "cargo new", "cargo init", "uv init", "npm init", "npm create", "dotnet new", "repo-standards apply", "uv run repo-standards apply", "new-rust-project", "uvx new-rust-project"]
+  loads-on: {run: cargo new app}
+  not-on: {run: cargo build}
 ---
 
 # Project setup
