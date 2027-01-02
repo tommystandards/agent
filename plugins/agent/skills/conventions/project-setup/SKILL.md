@@ -3,7 +3,7 @@ name: project-setup
 description: Use when starting code in a new repository, language or stack, before its first line, or selecting, adding or proposing plugins or standards for a repository.
 metadata:
   covers-files: [".claude/settings.json", ".claude/settings.local.json", ".codex/config.toml"]
-  covers-commands: ["gh repo create", "cargo new", "cargo init", "uv init", "npm init", "npm create", "dotnet new", "repo-standards apply", "uv run repo-standards", "new-rust-project", "uvx new-rust-project"]
+  covers-commands: ["gh repo create", "cargo new", "cargo init", "uv init", "npm init", "npm create", "dotnet new", "repo-standards apply", "uv run repo-standards apply", "new-rust-project", "uvx new-rust-project"]
 ---
 
 # Project setup
