@@ -8,8 +8,9 @@ the skill that applies it, under `skills/conventions/`, and a procedure that
 needs judgement is a task, under `skills/tasks/`. Each skill's `metadata` says
 when it loads, in
 [TJentic's format](https://github.com/tjentic/tjentic/blob/main/docs/skill-format/README.md):
-TJentic gives an agent its text before the step it is about. Without TJentic,
-Claude Code and Codex load it by its description.
+TJentic gives an agent its text before the step it is about, or from the start
+for one marked `always-on`. Without TJentic, Claude Code and Codex load it by its
+description.
 
 | Skill | What it covers |
 | --- | --- |
