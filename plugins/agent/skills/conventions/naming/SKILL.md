@@ -1,6 +1,8 @@
 ---
 name: naming
 description: Use when choosing or reviewing a name for a file, folder, command, flag, setting, type, function, variable or module.
+metadata:
+  covers-commands: ["git mv"]
 ---
 
 # Naming
